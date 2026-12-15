@@ -1,6 +1,6 @@
 [wrap-git]
 url = https://github.com/KhronosGroup/glslang
-revision = a8d28bd082bff18ffbe80996e922b012f915cf07
+revision = d1af4663be4afac702c852479b233a93272165b9
 depth = 1
 
 [update]
